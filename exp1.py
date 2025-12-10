@@ -1,2 +1,3 @@
 print("new file for test")
-print("modified")i
+print("modified in b")
+print("")
